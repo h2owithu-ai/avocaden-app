@@ -1,0 +1,8 @@
+{
+  "appId": "com.jhp.avocaden",
+  "appName": "아보카든: 프리즈마르 수호전",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0d0322"
+  }
+}
